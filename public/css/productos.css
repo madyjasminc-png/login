@@ -1,0 +1,235 @@
+:root {
+    color-scheme: light;
+    --ink: #1c1917;
+    --muted: #57534e;
+    --line: #e7e5e4;
+    --paper: #fafaf9;
+    --card: #ffffff;
+    --accent: #0f766e;
+    --accent-ink: #ffffff;
+    --danger: #b91c1c;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+}
+
+a {
+    color: var(--accent);
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 1.5rem;
+    background: var(--card);
+    border-bottom: 1px solid var(--line);
+}
+
+.brand {
+    font-weight: 700;
+    color: var(--ink);
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+h1 {
+    margin: 0 0 1rem;
+    font-size: 1.6rem;
+}
+
+.heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+}
+
+.heading p,
+.muted,
+.empty {
+    color: var(--muted);
+}
+
+.muted {
+    display: block;
+    margin-top: 0.2rem;
+    font-size: 0.9rem;
+}
+
+.flash {
+    margin: 0 0 1rem;
+    padding: 0.75rem 1rem;
+    background: #ccfbf1;
+    border: 1px solid #99f6e4;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--card);
+}
+
+th,
+td {
+    padding: 0.75rem;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+.card,
+form.card {
+    display: grid;
+    gap: 0.75rem;
+    padding: 1rem;
+    background: var(--card);
+    border: 1px solid var(--line);
+}
+
+.narrow {
+    max-width: 28rem;
+}
+
+.check {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+}
+
+.check input {
+    width: auto;
+}
+
+.user {
+    color: var(--muted);
+}
+
+label {
+    display: grid;
+    gap: 0.35rem;
+    font-weight: 600;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 0.55rem 0.7rem;
+    font: inherit;
+    color: inherit;
+    border: 1px solid #d6d3d1;
+    background: #fff;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+td.actions {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    white-space: nowrap;
+}
+
+button,
+.button {
+    display: inline-block;
+    padding: 0.5rem 0.85rem;
+    font: inherit;
+    text-decoration: none;
+    color: var(--accent-ink);
+    background: var(--accent);
+    border: 1px solid var(--accent);
+    cursor: pointer;
+}
+
+.ghost {
+    color: var(--ink);
+    background: transparent;
+}
+
+button.link {
+    padding: 0;
+    color: var(--danger);
+    background: none;
+    border: 0;
+}
+
+.danger {
+    color: #fff;
+    background: var(--danger);
+    border-color: var(--danger);
+}
+
+.error {
+    margin: -0.4rem 0 0;
+    color: var(--danger);
+    font-size: 0.9rem;
+}
+
+dl {
+    margin: 0;
+}
+
+dt {
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+dd {
+    margin: 0.2rem 0 0;
+}
+
+.pager {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+form {
+    margin: 0;
+}
+
+@media (max-width: 640px) {
+    .row,
+    .heading,
+    .top {
+        display: grid;
+    }
+}
